@@ -26,4 +26,12 @@ Welcome to the I-Was-Framed-FacebookBot wiki!
 
 ***
 
-### #13: ![Step 2](https://www.iwasframed.com/images/github/facebookbot/13.jpg) #4: ![Step 4](https://www.iwasframed.com/images/github/facebookbot/4.jpg)
+### #13: ![Step 13](https://www.iwasframed.com/images/github/facebookbot/13.jpg) #14: ![Step 14](https://www.iwasframed.com/images/github/facebookbot/14.jpg)
+
+***
+
+### #15: ![Step 15](https://www.iwasframed.com/images/github/facebookbot/15.jpg) #: ![Step 16](https://www.iwasframed.com/images/github/facebookbot/16.jpg)
+
+***
+
+### #17: ![Step 17](https://www.iwasframed.com/images/github/facebookbot/17.jpg) #4: ![Step 18](https://www.iwasframed.com/images/github/facebookbot/18.jpg)
