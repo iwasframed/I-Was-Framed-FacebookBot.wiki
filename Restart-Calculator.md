@@ -6,4 +6,4 @@
 
 ***
 
-### Restart Calculator Step 1: ![Restart Calculator Step 2](https://www.iwasframed.com/images/github/facebookbot/restart2.jpg)
+### Restart Calculator Step 2: ![Restart Calculator Step 2](https://www.iwasframed.com/images/github/facebookbot/restart2.jpg)
